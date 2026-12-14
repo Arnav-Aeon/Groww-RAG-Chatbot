@@ -46,8 +46,9 @@ a `Last updated from sources:` line. It never gives investment advice.
   design: no statement-download content exists in the five permitted pages.
   Runbook: [`Data/demo_script.md`](Data/demo_script.md).
 - **Phase 8** — public deployment: code is on
-  [GitHub](https://github.com/Arnav-Aeon/Groww-RAG-Chatbot) and a Vercel-native
-  port lives in [`web/`](web/README.md). Vercel cannot host Streamlit, so the
+  [GitHub](https://github.com/Arnav-Aeon/Groww-RAG-Chatbot) and live at
+  **<https://groww-rag-chatbot-peach.vercel.app>**, a Vercel-native port in
+  [`web/`](web/README.md). Vercel cannot host Streamlit, so the
   port keeps the same five pages, guardrails, citation/footer contract and UI,
   but swaps PyTorch + Chroma for a 23 MB int8 ONNX encoder and a 224 KB static
   vector matrix. `web/scripts/verify_golden.py` reports 28/28 fact, 5/5
@@ -58,12 +59,25 @@ documented gap, no `statement_download` chunks, AC-4 partial (6 of 7).
 
 ## Public demo (Vercel)
 
-**URL:** _filled in after the first production deployment_
+**URL:** https://groww-rag-chatbot-peach.vercel.app
 
 Vercel runs serverless functions, not a Streamlit server, so this is a
 behavioural port rather than the same process: static HTML/CSS/JS in
 `web/public/`, one WSGI function in `web/api/`. It uses the same 58 chunks, the
 same precheck/postcheck rules and the same `manifest.fetched_at` footer.
+
+Live checks (14 Dec 2026):
+
+| Check | Result |
+| --- | --- |
+| `GET /api/health` | `200`, 58 chunks, `fetched_at` 2026-12-14 |
+| Five fact questions | answered, one Groww citation, 14 Dec 2026 footer |
+| Advice / PII / foreign AMC / unrelated | refused with the documented copy |
+| Statement download | coverage template + AMC overview (AC-4 gap) |
+| PII in response JSON or DOM | absent; bubble shows `[personal information hidden]` |
+| 375 px and 1280 px | no horizontal overflow, composer usable |
+| Citation link | `target="_blank" rel="noopener noreferrer"` |
+| Trace | collapsed by default, 3 retrieved chunks when expanded |
 
 ```powershell
 # Local preview of the deployed code path

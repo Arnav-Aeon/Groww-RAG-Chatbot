@@ -84,14 +84,27 @@ Set them for Production, Preview and Development. Never commit `.env`.
 
 ## Deploy
 
+The Vercel API now rejects CLI versions below 47, and the current CLI needs
+Node ≥ 22. On this machine Node 18.16.1 is installed, so the deploy ran with a
+portable Node 22:
+
 ```powershell
-cd "C:\Users\Arnav Pandita\Documents\rag chatbot\web"
-npx --yes vercel@39 --prod --yes --name groww-rag-chatbot
+# from web/
+$node = "$env:TEMP\node22\node-v22.14.0-win-x64"
+$env:PATH = "$node;$env:PATH"
+npx --yes vercel@latest --prod --yes --token $env:VERCEL_TOKEN
 ```
 
-The CLI uses the token in `VERCEL_TOKEN_KEY` if you pass `--token`, or the
-account's stored login. The function is capped at 60 s and 1 GB in
-`vercel.json`; the cold start loads the 23 MB model once per instance.
+`vercel.json` is validated strictly: `functions.api/index.py.includeFiles` must
+be a **string**, not an array — hence the single `api/**` value.
+
+Environment variables are created through the REST API with
+`POST /v10/projects/{id}/env` (`type: "encrypted"`, every target), which is more
+repeatable than the interactive `vercel env add`.
+
+Production URL: <https://groww-rag-chatbot-peach.vercel.app>. The function is
+capped at 60 s and 1 GB in `vercel.json`; the cold start loads the 23 MB model
+once per instance (~0.9 s warm on the golden set).
 
 ## Checks
 

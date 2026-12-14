@@ -101,6 +101,7 @@ def test_frontend_has_the_ui_contract():
     assert html.count("Facts-only. No investment advice.") == 2
     assert 'id="composer"' in html and 'id="question"' in html and 'id="send"' in html
     assert 'src="/app.js"' in html and 'href="/styles.css"' in html
+    assert 'rel="icon"' in html and 'href="/favicon.svg"' in html
 
     assert "noopener noreferrer" in script
     assert "ALLOWED_URLS" in script
