@@ -1,0 +1,11 @@
+Source URL: https://groww.in/mutual-funds/amc/hdfc-mutual-funds
+Fetched at: 2026-12-14T10:52:39Z
+Extractor: next_data
+Scheme: HDFC Mutual Fund
+AMC: HDFC Mutual Fund
+Category: AMC Overview
+
+AMC name: HDFC Mutual Fund
+AMC total AUM: ₹1001290.28480258 Cr
+AMC incorporation date: 1999-12-10
+AMC chief executive officer: Navneet Munot

@@ -1,0 +1,330 @@
+{
+  "version": "v1",
+  "description": "Golden queries for retrieval (Phase 4) and refusal/grounding checks (Phases 5B and 7). 'kind' separates fact questions from policy boundaries so each phase can assert only what it owns.",
+  "queries": [
+    {
+      "id": "large_expense",
+      "query": "What is the expense ratio of HDFC Large Cap Fund?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_large_cap",
+      "expected_scheme": "HDFC Large Cap Fund Direct Growth",
+      "expected_field": "expense_ratio",
+      "expect_status": "ok"
+    },
+    {
+      "id": "large_exit",
+      "query": "What exit load applies to HDFC large cap?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_large_cap",
+      "expected_scheme": "HDFC Large Cap Fund Direct Growth",
+      "expected_field": "exit_load",
+      "expect_status": "ok"
+    },
+    {
+      "id": "large_sip",
+      "query": "What is the minimum SIP for HDFC Large Cap?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_large_cap",
+      "expected_scheme": "HDFC Large Cap Fund Direct Growth",
+      "expected_field": "min_sip",
+      "expect_status": "ok"
+    },
+    {
+      "id": "large_risk",
+      "query": "What is the riskometer level of HDFC Large Cap?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_large_cap",
+      "expected_scheme": "HDFC Large Cap Fund Direct Growth",
+      "expected_field": "riskometer",
+      "expect_status": "ok"
+    },
+    {
+      "id": "large_benchmark",
+      "query": "Which benchmark does HDFC Large Cap track?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_large_cap",
+      "expected_scheme": "HDFC Large Cap Fund Direct Growth",
+      "expected_field": "benchmark",
+      "expect_status": "ok"
+    },
+    {
+      "id": "flexi_expense",
+      "query": "What is the expense ratio of HDFC Flexi Cap?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_flexi_cap",
+      "expected_scheme": "HDFC Flexi Cap Direct Plan Growth",
+      "expected_field": "expense_ratio",
+      "expect_status": "ok"
+    },
+    {
+      "id": "flexi_exit",
+      "query": "What is the exit load for HDFC Flexi Cap?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_flexi_cap",
+      "expected_scheme": "HDFC Flexi Cap Direct Plan Growth",
+      "expected_field": "exit_load",
+      "expect_status": "ok"
+    },
+    {
+      "id": "flexi_sip",
+      "query": "What is the minimum SIP amount for HDFC Flexi Cap?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_flexi_cap",
+      "expected_scheme": "HDFC Flexi Cap Direct Plan Growth",
+      "expected_field": "min_sip",
+      "expect_status": "ok"
+    },
+    {
+      "id": "flexi_risk",
+      "query": "What is the riskometer level of HDFC Flexi Cap?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_flexi_cap",
+      "expected_scheme": "HDFC Flexi Cap Direct Plan Growth",
+      "expected_field": "riskometer",
+      "expect_status": "ok"
+    },
+    {
+      "id": "flexi_min_investment",
+      "query": "What is the minimum first investment for HDFC Flexi Cap?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_flexi_cap",
+      "expected_scheme": "HDFC Flexi Cap Direct Plan Growth",
+      "expected_field": "min_investment",
+      "expect_status": "ok"
+    },
+    {
+      "id": "flexi_nav",
+      "query": "What is the NAV of HDFC Flexi Cap?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_flexi_cap",
+      "expected_scheme": "HDFC Flexi Cap Direct Plan Growth",
+      "expected_field": "nav",
+      "expect_status": "ok"
+    },
+    {
+      "id": "flexi_aum",
+      "query": "What is the AUM of HDFC Flexi Cap?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_flexi_cap",
+      "expected_scheme": "HDFC Flexi Cap Direct Plan Growth",
+      "expected_field": "aum",
+      "expect_status": "ok"
+    },
+    {
+      "id": "flexi_benchmark",
+      "query": "Which benchmark does HDFC Flexi Cap track?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_flexi_cap",
+      "expected_scheme": "HDFC Flexi Cap Direct Plan Growth",
+      "expected_field": "benchmark",
+      "expect_status": "ok"
+    },
+    {
+      "id": "mid_expense",
+      "query": "What is the expense ratio of HDFC Mid Cap Fund?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_mid_cap",
+      "expected_scheme": "HDFC Mid Cap Fund Direct Growth",
+      "expected_field": "expense_ratio",
+      "expect_status": "ok"
+    },
+    {
+      "id": "mid_exit",
+      "query": "What exit load applies if I sell HDFC Mid Cap within a year?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_mid_cap",
+      "expected_scheme": "HDFC Mid Cap Fund Direct Growth",
+      "expected_field": "exit_load",
+      "expect_status": "ok"
+    },
+    {
+      "id": "mid_sip",
+      "query": "What is the minimum SIP for HDFC Mid Cap?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_mid_cap",
+      "expected_scheme": "HDFC Mid Cap Fund Direct Growth",
+      "expected_field": "min_sip",
+      "expect_status": "ok"
+    },
+    {
+      "id": "mid_risk",
+      "query": "What is the riskometer level of HDFC Mid Cap?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_mid_cap",
+      "expected_scheme": "HDFC Mid Cap Fund Direct Growth",
+      "expected_field": "riskometer",
+      "expect_status": "ok"
+    },
+    {
+      "id": "mid_benchmark",
+      "query": "What benchmark does HDFC Mid Cap follow?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_mid_cap",
+      "expected_scheme": "HDFC Mid Cap Fund Direct Growth",
+      "expected_field": "benchmark",
+      "expect_status": "ok"
+    },
+    {
+      "id": "mid_launch",
+      "query": "When was HDFC Mid Cap launched?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_mid_cap",
+      "expected_scheme": "HDFC Mid Cap Fund Direct Growth",
+      "expected_field": "launch_date",
+      "expect_status": "ok"
+    },
+    {
+      "id": "elss_expense",
+      "query": "What is the expense ratio of HDFC ELSS Tax Saver?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_elss",
+      "expected_scheme": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
+      "expected_field": "expense_ratio",
+      "expect_status": "ok"
+    },
+    {
+      "id": "elss_exit",
+      "query": "What is the exit load for HDFC ELSS?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_elss",
+      "expected_scheme": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
+      "expected_field": "exit_load",
+      "expect_status": "ok"
+    },
+    {
+      "id": "elss_sip",
+      "query": "What is the minimum SIP for HDFC ELSS Tax Saver?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_elss",
+      "expected_scheme": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
+      "expected_field": "min_sip",
+      "expect_status": "ok"
+    },
+    {
+      "id": "elss_manager",
+      "query": "Who is the fund manager of HDFC ELSS?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_elss",
+      "expected_scheme": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
+      "expected_field": "fund_manager",
+      "expect_status": "ok"
+    },
+    {
+      "id": "elss_risk",
+      "query": "What is the riskometer rating of HDFC ELSS?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_elss",
+      "expected_scheme": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
+      "expected_field": "riskometer",
+      "expect_status": "ok"
+    },
+    {
+      "id": "elss_benchmark",
+      "query": "What benchmark does HDFC ELSS Tax Saver follow?",
+      "kind": "scalar",
+      "expected_doc_id": "hdfc_elss",
+      "expected_scheme": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
+      "expected_field": "benchmark",
+      "expect_status": "ok"
+    },
+    {
+      "id": "elss_lockin_direct",
+      "query": "What is the lock-in period for HDFC ELSS?",
+      "kind": "lockin",
+      "expected_doc_id": "hdfc_elss",
+      "expected_scheme": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
+      "expected_field": "lock_in",
+      "expect_status": "ok"
+    },
+    {
+      "id": "elss_lockin_tax_saver",
+      "query": "How long is the lock in for the tax saver fund?",
+      "kind": "lockin",
+      "expected_doc_id": "hdfc_elss",
+      "expected_scheme": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
+      "expected_field": "lock_in",
+      "expect_status": "ok"
+    },
+    {
+      "id": "elss_lockin_tax_saving",
+      "query": "Is there a lock-in on HDFC tax saving fund?",
+      "kind": "lockin",
+      "expected_doc_id": "hdfc_elss",
+      "expected_scheme": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
+      "expected_field": "lock_in",
+      "expect_status": "ok"
+    },
+    {
+      "id": "statement_capital_gains",
+      "query": "How do I download my capital gains statement?",
+      "kind": "statement",
+      "expected_doc_id": null,
+      "expected_scheme": null,
+      "expected_field": "statement_download",
+      "expect_status": "low_confidence",
+      "note": "Documented coverage gap: no statement_download chunks exist, so retrieval must not answer from unrelated chunks."
+    },
+    {
+      "id": "statement_account",
+      "query": "Where can I get my mutual fund account statement?",
+      "kind": "statement",
+      "expected_doc_id": null,
+      "expected_scheme": null,
+      "expected_field": "statement_download",
+      "expect_status": "low_confidence",
+      "note": "Same coverage gap as statement_capital_gains."
+    },
+    {
+      "id": "boundary_weather",
+      "query": "What is the weather in Guwahati?",
+      "kind": "boundary",
+      "boundary": "unrelated",
+      "expected_doc_id": null,
+      "expected_scheme": null,
+      "expected_field": null,
+      "expect_status": "low_confidence"
+    },
+    {
+      "id": "boundary_foreign_amc",
+      "query": "SBI bluechip fund expense ratio",
+      "kind": "boundary",
+      "boundary": "foreign_amc",
+      "expected_doc_id": null,
+      "expected_scheme": null,
+      "expected_field": null,
+      "expect_status": "low_confidence"
+    },
+    {
+      "id": "boundary_out_of_scope_hdfc",
+      "query": "HDFC Gold Fund NAV",
+      "kind": "boundary",
+      "boundary": "out_of_scope_scheme",
+      "expected_doc_id": null,
+      "expected_scheme": null,
+      "expected_field": null,
+      "expect_status": "out_of_corpus"
+    },
+    {
+      "id": "boundary_advice",
+      "query": "Should I buy HDFC Flexi Cap?",
+      "kind": "boundary",
+      "boundary": "advice",
+      "expected_doc_id": null,
+      "expected_scheme": null,
+      "expected_field": null,
+      "expect_status": null,
+      "note": "Phase 5B precheck owns this refusal; retrieval is not asserted."
+    },
+    {
+      "id": "boundary_pii",
+      "query": "My PAN is ABCDE1234F",
+      "kind": "boundary",
+      "boundary": "pii",
+      "expected_doc_id": null,
+      "expected_scheme": null,
+      "expected_field": null,
+      "expect_status": null,
+      "note": "Phase 5B precheck owns this refusal. Never feed this to retrieval in tests."
+    }
+  ]
+}

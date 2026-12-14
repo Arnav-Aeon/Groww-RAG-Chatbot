@@ -1,0 +1,24 @@
+Source URL: https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth
+Fetched at: 2026-12-14T10:52:39Z
+Extractor: next_data
+Scheme: HDFC ELSS Tax Saver Fund Direct Plan Growth
+AMC: HDFC Mutual Fund
+Category: ELSS
+
+Expense ratio: 1.18%
+Base expense ratio: 0.96%
+Exit load: Nil
+Min. SIP: ₹500
+Min. for 1st investment: ₹500
+Lock-in: 3 years
+Riskometer: Moderately High
+Benchmark: NIFTY 500 TRI
+Benchmark index name: NIFTY 500 Total Return Index
+Fund manager: Vinay Kulkarni
+NAV: ₹1605.834
+AUM: ₹16845.53 Cr
+Launch date: 01-Jan-2013
+Fund category: ELSS (Equity)
+
+About the fund:
+The scheme seeks to generate capital appreciation / income from a portfolio, comprising predominantly of equity & equity related instruments.

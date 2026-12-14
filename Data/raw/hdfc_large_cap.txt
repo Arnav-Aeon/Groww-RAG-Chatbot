@@ -1,0 +1,23 @@
+Source URL: https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth
+Fetched at: 2026-12-14T10:52:39Z
+Extractor: next_data
+Scheme: HDFC Large Cap Fund Direct Growth
+AMC: HDFC Mutual Fund
+Category: Large Cap
+
+Expense ratio: 1.0%
+Base expense ratio: 0.81%
+Exit load: Exit load of 1% if redeemed within 1 year
+Min. SIP: ₹100
+Min. for 1st investment: ₹100
+Riskometer: Moderately High
+Benchmark: NIFTY 100 TRI
+Benchmark index name: NIFTY 100 Total Return Index
+Fund manager: Prashant Jain
+NAV: ₹1300.145
+AUM: ₹41863.23 Cr
+Launch date: 01-Jan-2013
+Fund category: Large Cap (Equity)
+
+About the fund:
+The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Large-Cap companies.

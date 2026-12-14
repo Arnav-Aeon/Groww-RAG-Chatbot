@@ -1,0 +1,21 @@
+# Secrets and local state — never committed
+.env
+.env.local
+
+# Generated artefacts (rebuildable from Data/chunks.jsonl)
+chroma/
+logs/
+
+# Raw HTML snapshots are kept for debugging only; the .txt files are the artefact
+Data/raw/*.html
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local caches (MiniLM tokenizer)
+.cache/

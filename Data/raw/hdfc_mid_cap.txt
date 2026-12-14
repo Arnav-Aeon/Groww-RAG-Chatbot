@@ -1,0 +1,23 @@
+Source URL: https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth
+Fetched at: 2026-12-14T10:52:39Z
+Extractor: next_data
+Scheme: HDFC Mid Cap Fund Direct Growth
+AMC: HDFC Mutual Fund
+Category: Mid Cap
+
+Expense ratio: 0.73%
+Base expense ratio: 0.59%
+Exit load: Exit load of 1% if redeemed within 1 year.
+Min. SIP: ₹100
+Min. for 1st investment: ₹100
+Riskometer: Moderately High
+Benchmark: NIFTY Midcap 150 TRI
+Benchmark index name: NIFTY Midcap 150 Total Return Index
+Fund manager: Chirag Setalvad
+NAV: ₹233.351
+AUM: ₹109847.79 Cr
+Launch date: 01-Jan-2013
+Fund category: Mid Cap (Equity)
+
+About the fund:
+The scheme seeks to provide long-term capital appreciation/income by investing predominantly in Mid-Cap companies.

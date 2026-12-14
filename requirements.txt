@@ -1,0 +1,22 @@
+# Runtime stack — pins checked against the actual environment on 2026-12-14.
+# Phase 0 installs the first block only; later phases enable their own pins so
+# scaffolding does not require a 2.5 GB download during setup.
+
+httpx==0.29.0
+beautifulsoup4==4.15.0
+readability-lxml==0.9
+lxml==6.2.1
+python-dotenv==1.2.4
+pytest==9.2.0
+pytest-cov==7.1.0
+
+# --- Phase 2 (chunking: real MiniLM tokenizer for the 120-token cap) ---
+tokenizers==0.23.3
+
+# --- Phase 3 (embedding / vector store) ---
+sentence-transformers==6.3.0
+chromadb==1.5.9
+
+# --- Phase 5A+ (generation / UI) ---
+groq==1.7.0
+streamlit==1.65.0   # 1.68.0 is not on PyPI; 1.65.0 is the latest available
