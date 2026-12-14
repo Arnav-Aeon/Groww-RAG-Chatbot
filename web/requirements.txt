@@ -1,0 +1,6 @@
+# Runtime dependencies for the Vercel function only.
+# Kept deliberately tiny: no torch, no sentence-transformers, no Chroma, no
+# Streamlit. The 23 MB int8 MiniLM model ships in api/model/.
+numpy==2.2.6
+onnxruntime==1.23.2
+tokenizers==0.23.3

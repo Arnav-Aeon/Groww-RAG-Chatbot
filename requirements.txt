@@ -20,3 +20,8 @@ chromadb==1.5.9
 # --- Phase 5A+ (generation / UI) ---
 groq==1.7.0
 streamlit==1.65.0   # 1.68.0 is not on PyPI; 1.65.0 is the latest available
+
+# --- Phase 8 (Vercel port: ONNX encoder + golden parity tests) ---
+# The deployed function installs web/requirements.txt instead; this pin only
+# lets the local suite exercise the port.
+onnxruntime==1.23.2

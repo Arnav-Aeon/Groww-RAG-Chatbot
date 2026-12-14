@@ -45,9 +45,39 @@ a `Last updated from sources:` line. It never gives investment advice.
   in [`Data/qa_report.md`](Data/qa_report.md). AC-4 is **partial (6 of 7)** by
   design: no statement-download content exists in the five permitted pages.
   Runbook: [`Data/demo_script.md`](Data/demo_script.md).
+- **Phase 8** — public deployment: code is on
+  [GitHub](https://github.com/Arnav-Aeon/Groww-RAG-Chatbot) and a Vercel-native
+  port lives in [`web/`](web/README.md). Vercel cannot host Streamlit, so the
+  port keeps the same five pages, guardrails, citation/footer contract and UI,
+  but swaps PyTorch + Chroma for a 23 MB int8 ONNX encoder and a 224 KB static
+  vector matrix. `web/scripts/verify_golden.py` reports 28/28 fact, 5/5
+  refusals, 2/2 coverage gaps.
 
 The statement-download decision is closed in `Data/field_inventory.md` §4:
 documented gap, no `statement_download` chunks, AC-4 partial (6 of 7).
+
+## Public demo (Vercel)
+
+**URL:** _filled in after the first production deployment_
+
+Vercel runs serverless functions, not a Streamlit server, so this is a
+behavioural port rather than the same process: static HTML/CSS/JS in
+`web/public/`, one WSGI function in `web/api/`. It uses the same 58 chunks, the
+same precheck/postcheck rules and the same `manifest.fetched_at` footer.
+
+```powershell
+# Local preview of the deployed code path
+.\.venv\Scripts\python.exe web\scripts\verify_golden.py
+.\.venv\Scripts\python.exe web\scripts\dev_server.py    # http://127.0.0.1:8600
+
+# Deploy (from web/)
+cd web
+npx --yes vercel@39 --prod --yes --name groww-rag-chatbot
+```
+
+Required environment variable: `GROQ_API_KEY`. Optional: `GROQ_MODEL`,
+`LLM_TEMPERATURE`, `RETRIEVAL_TOP_K`, `RETRIEVAL_MIN_SCORE`. Details and the
+size budget are in [`web/README.md`](web/README.md).
 
 ## Load the corpus (Phase 1)
 
@@ -302,9 +332,11 @@ without `--refresh` (or `ALLOW_REFRESH=true`).
 .\.venv\Scripts\python.exe scripts\eval_golden.py          # offline gate
 .\.venv\Scripts\python.exe scripts\eval_golden.py --live   # answer-level, cached
 .\.venv\Scripts\python.exe scripts\qa_failure_drills.py    # four drills
+.\.venv\Scripts\python.exe web\scripts\verify_golden.py     # Vercel port gate
 ```
 
-Current evidence: **463 tests pass**, coverage **72%** (reported, not gated);
+Current evidence: **536 tests pass** (463 app + 73 Vercel-port), coverage **72%**
+of `src/` (reported, not gated);, coverage **72%** (reported, not gated);
 the live golden eval is **28/28 fact, 5/5 refusal, 35/35 citation/grounding**;
 all four failure drills pass. The AC-by-AC evidence is in
 [`Data/qa_report.md`](Data/qa_report.md) and the walkthrough is in
@@ -319,6 +351,7 @@ Data/raw/        5 page snapshots (HTML; .txt from Phase 1)
 src/             loader · chunker · embedder · retriever · guardrails · generator · app
 scripts/         fetch_corpus.py (Phase 0), build_index.py (Phase 3),
                  run_live_rubric.py, eval_golden.py, qa_failure_drills.py (QA)
+web/             Vercel port: WSGI API, static UI, int8 ONNX model, 58 vectors
 tests/           one file per stage (scaffold, loader, chunker, embedder, …)
 logs/            local, gitignored
 chroma/          vector store, gitignored

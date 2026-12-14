@@ -9,6 +9,9 @@ logs/
 # Raw HTML snapshots are kept for debugging only; the .txt files are the artefact
 Data/raw/*.html
 
+# Vercel CLI local state
+.vercel/
+
 # Python
 .venv/
 __pycache__/

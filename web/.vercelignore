@@ -1,0 +1,3 @@
+# Dev-only files; the function needs api/ and public/ only.
+scripts/
+README.md

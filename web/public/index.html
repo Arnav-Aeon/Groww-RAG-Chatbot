@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#00a86b" />
+  <meta name="description" content="Facts-only answers about five HDFC Mutual Fund schemes, sourced from official Groww pages." />
+  <title>HDFC Mutual Fund FAQ</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <p class="kicker">Facts-only · Five official pages</p>
+      <h1>HDFC Mutual Fund, answered from official pages</h1>
+      <p class="subtitle">
+        Facts-only answers about expense ratio, exit load, lock-in, SIP, NAV and
+        the other published details of four HDFC schemes.
+      </p>
+    </header>
+
+    <main id="chat" class="chat" aria-live="polite" aria-label="Conversation"></main>
+
+    <div class="dock">
+      <div id="chips" class="chips" aria-label="Example questions">
+        <button type="button" class="chip" data-question="What is the expense ratio of HDFC Flexi Cap Direct Growth?">
+          What is the expense ratio of HDFC Flexi Cap Direct Growth?
+        </button>
+        <button type="button" class="chip" data-question="What is the lock-in period for HDFC ELSS Tax Saver?">
+          What is the lock-in period for HDFC ELSS Tax Saver?
+        </button>
+        <button type="button" class="chip" data-question="How do I download my capital-gains statement?">
+          How do I download my capital-gains statement?
+        </button>
+      </div>
+
+      <p class="composer-note">Facts-only. No investment advice.</p>
+
+      <form id="composer" class="composer" autocomplete="off">
+        <label class="sr-only" for="question">Ask a question about an HDFC scheme</label>
+        <textarea id="question" name="question" rows="1" maxlength="500"
+          placeholder="Ask about expense ratio, exit load, lock-in…" enterkeyhint="send"></textarea>
+        <button id="send" type="submit" class="send">Send</button>
+      </form>
+
+      <footer class="footer">
+        <span>Facts-only. No investment advice.</span>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <span id="footer-date">Last updated from sources: 14 Dec 2026</span>
+      </footer>
+    </div>
+  </div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
