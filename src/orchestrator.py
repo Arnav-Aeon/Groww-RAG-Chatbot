@@ -43,11 +43,7 @@ from src.guardrails import (
 from src.retriever import Hit, RetrievalError, RetrievalResult, retrieve
 
 #: PRD §7 copy. Kept here so the UI and its tests share one source.
-WELCOME = "HDFC Mutual Fund, answered from official pages"
-SUBTITLE = (
-    "Facts-only answers about expense ratio, exit load, lock-in, SIP, NAV and "
-    "the other published details of four HDFC schemes."
-)
+WELCOME = "Groww chatbot"
 COMPOSER_PLACEHOLDER = "Ask about expense ratio, exit load, lock-in…"
 TRACE_LABEL = "Why this answer"
 ERROR_MESSAGE = "Couldn't fetch an answer right now. Please try again."

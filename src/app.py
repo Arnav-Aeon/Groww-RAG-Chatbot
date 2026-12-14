@@ -28,7 +28,6 @@ from src.guardrails import DISCLAIMER, format_source_date
 from src.orchestrator import (
     COMPOSER_PLACEHOLDER,
     EXAMPLE_CHIPS,
-    SUBTITLE,
     TRACE_LABEL,
     WELCOME,
     AnswerMessage,
@@ -41,7 +40,7 @@ from src.orchestrator import (
 )
 from src.retriever import RetrievalError
 
-PAGE_TITLE = "HDFC Mutual Fund FAQ"
+PAGE_TITLE = "Groww chatbot"
 SOURCE_LABEL = "Official source · Groww"
 AVATARS = {"user": "🧑", "assistant": "🌿"}
 RULE_LABELS = {
@@ -303,12 +302,7 @@ def _render_message(message: dict) -> None:
 
 
 def _render_empty_state() -> None:
-    st.markdown(
-        '<div class="hero-kicker">HDFC Mutual Fund · 5 official pages</div>',
-        unsafe_allow_html=True,
-    )
     st.title(WELCOME)
-    st.markdown(f'<p class="hero-subtitle">{html.escape(SUBTITLE)}</p>', unsafe_allow_html=True)
     st.markdown("#### Try a fact question")
     st.markdown(
         '<p class="chip-hint">Three examples — each answer cites one official page.</p>',
@@ -528,10 +522,6 @@ def main() -> None:
     if not messages:
         _render_empty_state()
     else:
-        st.markdown(
-            '<div class="hero-kicker">HDFC Mutual Fund · facts only</div>',
-            unsafe_allow_html=True,
-        )
         for message in messages:
             _render_message(message)
 
